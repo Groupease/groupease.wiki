@@ -33,6 +33,21 @@ Return a details for a single Channel.
 
 ## Error Responses
 
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+### Or
+
 **Condition** : If Channel does not exist with the provided `id` parameter.
 
 **Code** : `404 NOT FOUND`

@@ -55,6 +55,21 @@ posted to `/api/channels/2`...
 
 ## Error Response
 
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+### Or
+
 **Condition** : Channel does not exist at URL
 
 **Code** : `404 NOT FOUND`

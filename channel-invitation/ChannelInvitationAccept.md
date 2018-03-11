@@ -1,1 +1,73 @@
-# Accept a Channel Request
+# Accept a Channel Invitation
+
+Allows a recipient to accept a Channel Invitation,
+immediately adding the recipient as a Channel Member.
+
+**URL** : `/api/users/:userId/channel-invitations/:channelInvitationId/acceptance`
+
+**URL Parameters** :
+`userId=[long]` where `userId` is the ID of a User on the server.
+`channelInvitationId=[long]` where `channelInvitationId` is the ID of a Channel Invitation on the server.
+
+**Method** : `POST`
+
+**Auth required** : YES
+
+**Permissions required** : User is Invitation Recipient.
+
+**Data constraints** : `{}`
+
+**Data example**: Request body is ignored.
+
+## Success Responses
+
+**Condition** : If the Channel Invitation exists and Authenticated User is Recipient.
+
+**Code** : `204 NO CONTENT`
+
+**Content** : `{}`
+
+## Error Responses
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+### Or
+
+**Condition** : If there was no Channel Invitation found to accept.
+
+**Code** : `404 NOT FOUND`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.ChannelInvitationNotFoundException",
+    "message": "Channel Invitation {id} not found."
+}
+```
+
+### Or
+
+**Condition** : Authorized User is not the Recipient.
+
+**Code** : `403 FORBIDDEN`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.ChannelInvitationAcceptanceByNonRecipientException",
+    "message": "Channel Invitations can only be accepted by the recipient."
+}
+```

@@ -51,6 +51,21 @@ Channel 'id' MUST NOT be provided.
 
 ## Error Responses
 
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+### Or
+
 **Condition** : If Channel already exists with provided name.
 
 **Code** : `409 CONFLICT`
@@ -66,7 +81,7 @@ Channel 'id' MUST NOT be provided.
 
 ### Or
 
-**Condition** : If fields are missed.
+**Condition** : If `name` field is absent.
 
 **Code** : `400 BAD REQUEST`
 
@@ -74,8 +89,7 @@ Channel 'id' MUST NOT be provided.
 
 ```json
 {
-    "name": [
-        "This field is required."
-    ]
+    "type": "io.github.groupease.exception.ChannelNameMissingException",
+    "message": "Channel `name` is required."
 }
 ```

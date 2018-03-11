@@ -14,7 +14,7 @@ Delete the Channel with the provided `id` if the Authenticated User is an Owner 
 
 **Data** : `{}`
 
-## Success Response
+## Success Responses
 
 **Condition** : If the Channel exists and User is a Channel Owner.
 
@@ -23,6 +23,21 @@ Delete the Channel with the provided `id` if the Authenticated User is an Owner 
 **Content** : `{}`
 
 ## Error Responses
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+### Or
 
 **Condition** : If there was no Channel found to delete.
 

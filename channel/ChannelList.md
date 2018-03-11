@@ -2,7 +2,7 @@
 
 Return all Channels in alphabetical order by name.
 
-**URL** : `/api/channels/`
+**URL** : `/api/channels`
 
 **Method** : `GET`
 
@@ -44,4 +44,19 @@ Return all Channels in alphabetical order by name.
         "lastUpdatedOn": 1501500000000
     }
 ]
+```
+
+## Error Response
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
 ```
