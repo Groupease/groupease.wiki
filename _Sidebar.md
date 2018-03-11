@@ -29,7 +29,6 @@
         * [[Get|GroupGet]]
         * [[Create|GroupCreate]]
         * [[Update|GroupUpdate]]
-        * [[Delete|GroupDelete]]
     * Group Invitation
     * Group Join Request
     * Groupease User
