@@ -13,12 +13,14 @@
         * [[Create|ChannelInvitationCreate]]
         * [[Accept|ChannelInvitationAccept]]
         * [[Reject|ChannelInvitationReject]]
+        * [[Delete|ChannelInvitationDelete]]
     * Channel Join Request
         * [[List|ChannelJoinRequestList]]
         * [[Get|ChannelJoinRequestGet]]
         * [[Create|ChannelJoinRequestCreate]]
         * [[Accept|ChannelJoinRequestAccept]]
         * [[Reject|ChannelJoinRequestReject]]
+        * [[Delete|ChannelJoinRequestDelete]]
     * Channel Member
         * [[List|ChannelMemberList]]
         * [[Get|ChannelMemberGet]]
@@ -35,10 +37,12 @@
         * [[Create|GroupInvitationCreate]]
         * [[Accept|GroupInvitationAccept]]
         * [[Reject|GroupInvitationReject]]
+        * [[Delete|GroupInvitationDelete]]
     * Group Join Request
         * [[List|GroupJoinRequestList]]
         * [[Get|GroupJoinRequestGet]]
         * [[Create|GroupJoinRequestCreate]]
         * [[Accept|GroupJoinRequestAccept]]
         * [[Reject|GroupJoinRequestReject]]
+        * [[Delete|GroupJoinRequestDelete]]
     * Groupease User
