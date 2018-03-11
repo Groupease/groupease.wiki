@@ -1,1 +1,1 @@
-# List All Channel Join Requests for a Channel
+# List All Channel Join Requests for a Channel or Recipient

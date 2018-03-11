@@ -1,1 +1,1 @@
-# Create Channel Invitation
+# Create Channel Join Request

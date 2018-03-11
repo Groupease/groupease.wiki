@@ -30,5 +30,15 @@
         * [[Create|GroupCreate]]
         * [[Update|GroupUpdate]]
     * Group Invitation
+        * [[List|GroupInvitationList]]
+        * [[Get|GroupInvitationGet]]
+        * [[Create|GroupInvitationCreate]]
+        * [[Accept|GroupInvitationAccept]]
+        * [[Reject|GroupInvitationReject]]
     * Group Join Request
+        * [[List|GroupJoinRequestList]]
+        * [[Get|GroupJoinRequestGet]]
+        * [[Create|GroupJoinRequestCreate]]
+        * [[Accept|GroupJoinRequestAccept]]
+        * [[Reject|GroupJoinRequestReject]]
     * Groupease User
