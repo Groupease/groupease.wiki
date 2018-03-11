@@ -20,7 +20,16 @@
         * [[Accept|ChannelJoinRequestAccept]]
         * [[Reject|ChannelJoinRequestReject]]
     * Channel Member
+        * [[List|ChannelMemberList]]
+        * [[Get|ChannelMemberGet]]
+        * [[Update|ChannelMemberUpdate]]
+        * [[Delete|ChannelMemberDelete]]
     * Group
+        * [[List|GroupList]]
+        * [[Get|GroupGet]]
+        * [[Create|GroupCreate]]
+        * [[Update|GroupUpdate]]
+        * [[Delete|GroupDelete]]
     * Group Invitation
     * Group Join Request
     * Groupease User
