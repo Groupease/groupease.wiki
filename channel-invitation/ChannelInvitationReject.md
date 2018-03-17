@@ -1,7 +1,6 @@
 # Reject a Channel Invitation
 
-Allows a recipient to reject a Channel Invitation,
-immediately adding the recipient as a Channel Member.
+Allows a recipient to reject a Channel Invitation. The invitation will be removed from the server and the recipient will not become a Channel Member.
 
 **URL** : `/api/users/:userId/channel-invitations/:channelInvitationId/rejection`
 
