@@ -35,6 +35,7 @@ Returns details for all outstanding Channel Join Requests for a channel.
             "nickname": "gpb01"
         },
         "comments": "Late registrant for this section - can I please be added to this Groupease channel?",
+        "status": "Pending owner review",
         "createdOn": 1520000000000
     }
 ]
