@@ -11,7 +11,7 @@ Returns details for all outstanding Channel Join Requests for a channel.
 
 **Auth required** : YES
 
-**Permissions required** : User is an Owner of the specified Channel.
+**Permissions required** : User is an Owner of the specified Channel. Or, if the User is not a Member of the Channel, returns only Join Requests created by this User.
 
 **Data constraints** : `{}`
 
@@ -55,20 +55,6 @@ Returns details for all outstanding Channel Join Requests for a channel.
 }
 ```
 
-### Or
-
-**Condition** : Authenticated User is not an owner of the channel.
-
-**Code** : `403 FORBIDDEN`
-
-**Content** :
-
-```json
-{
-    "type": "io.github.groupease.exception.ChannelJoinRequestViewByNonOwnerException",
-    "message": "Channel join requests can only be viewed by an owner of the channel."
-}
-```
 ### Or
 
 **Condition** : The Channel ID is not valid.
