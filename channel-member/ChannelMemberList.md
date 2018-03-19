@@ -11,7 +11,7 @@ Returns members for a specified channel.
 
 **Auth required** : YES
 
-**Permissions required** : User is an Owner of the specified Channel.
+**Permissions required** : User is a member of the specified Channel.
 
 **Data constraints** : `{}`
 
