@@ -55,7 +55,7 @@ posted to `/api/groups/2`...
 
 ## Error Response
 
-**Condition** : User is not authenticated.
+**Condition** : User is not member of the channel.
 
 **Code** : `401 Unauthorized`
 
@@ -63,8 +63,8 @@ posted to `/api/groups/2`...
 
 ```json
 {
-    "type": "io.github.groupease.exception.NotSignedInException",
-    "message": "Authentication is required."
+    "type": "io.github.groupease.exception.NotMemberException",
+    "message": "User needs to be member of the channel."
 }
 ```
 
