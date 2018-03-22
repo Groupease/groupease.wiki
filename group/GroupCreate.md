@@ -51,7 +51,7 @@ Group 'id' MUST NOT be provided.
 
 ## Error Responses
 
-**Condition** : User is not authenticated.
+**Condition** : User is not member of the channel.
 
 **Code** : `401 Unauthorized`
 
@@ -59,8 +59,8 @@ Group 'id' MUST NOT be provided.
 
 ```json
 {
-    "type": "io.github.groupease.exception.NotSignedInException",
-    "message": "Authentication is required."
+    "type": "io.github.groupease.exception.NotMemberException",
+    "message": "User needs to be member of the channel."
 }
 ```
 
