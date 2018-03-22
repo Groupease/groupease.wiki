@@ -48,7 +48,7 @@ Return all Groups in alphabetical order by name.
 
 ## Error Response
 
-**Condition** : User is not member of channel.
+**Condition** : User is not member of the channel.
 
 **Code** : `401 Unauthorized`
 
@@ -57,6 +57,6 @@ Return all Groups in alphabetical order by name.
 ```json
 {
     "type": "io.github.groupease.exception.NotMemberException",
-    "message": "Only members of channel can view all the groups."
+    "message": "User needs to be member of the channel."
 }
 ```
