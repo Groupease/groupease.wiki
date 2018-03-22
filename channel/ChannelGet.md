@@ -33,7 +33,7 @@ Return a details for a single Channel.
 
 ## Error Responses
 
-**Condition** : User is not authenticated.
+**Condition** : User is not member of channel.
 
 **Code** : `401 Unauthorized`
 
@@ -41,8 +41,8 @@ Return a details for a single Channel.
 
 ```json
 {
-    "type": "io.github.groupease.exception.NotSignedInException",
-    "message": "Authentication is required."
+    "type": "io.github.groupease.exception.NotMemberException",
+    "message": "User needs to be the member of the channel."
 }
 ```
 
