@@ -31,6 +31,7 @@
         * [[Get|GroupGet]]
         * [[Create|GroupCreate]]
         * [[Update|GroupUpdate]]
+        * [[Leave|GroupLeave]]
     * Group Invitation
         * [[List|GroupInvitationList]]
         * [[Get|GroupInvitationGet]]
@@ -46,3 +47,4 @@
         * [[Reject|GroupJoinRequestReject]]
         * [[Delete|GroupJoinRequestDelete]]
     * Groupease User
+* [[Database|DatabaseOverview]]
