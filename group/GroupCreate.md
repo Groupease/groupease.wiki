@@ -9,7 +9,7 @@ not already exist.
 
 **Auth required** : YES
 
-**Permissions required** : None
+**Permissions required** : User needs to be member of the channel.
 
 **Data constraints**
 
@@ -50,6 +50,32 @@ Group 'id' MUST NOT be provided.
 ```
 
 ## Error Responses
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+**Condition** : The Channel ID is not valid.
+
+**Code** : `404 NOT FOUND`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.ChannelNotFoundException",
+    "message": "Channel {id} not found."
+}
+```
 
 **Condition** : User is not member of the channel.
 
@@ -93,3 +119,5 @@ Group 'id' MUST NOT be provided.
     "message": "Group `name` is required."
 }
 ```
+
+
