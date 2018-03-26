@@ -4,8 +4,8 @@ Return all Groups in alphabetical order by name.
 
 **URL** : `/api/channels/:channelID/groups`
 
-**URL Parameters** :
-`channelId=[long]` where `channelId` is the ID of a Channel on the server.
+**URL Parameters** : `channelId=[long]` where `channelId` is the ID of a Channel on the server.
+`groupId=[long]` where `groupId` is the ID of a Group on the server.
 
 **Method** : `GET`
 
@@ -29,7 +29,7 @@ Return all Groups in alphabetical order by name.
 
 **Code** : `200 OK`
 
-**Content** : In this example, there are two Channels in system
+**Content** : In this example, there are two Groups under channel 1
 `CS6675-Team1` and `CS6675-Team2`:
 
 ```json
@@ -38,12 +38,14 @@ Return all Groups in alphabetical order by name.
         "id": 2,
         "name": "CS6675-Team1",
         "description": "Groupease",
+        "channel":1,
         "lastUpdatedOn": 1519515667372
     },
     {
         "id": 1,
         "name": "CS6675-Team2",
         "description": "Geolocator",
+        "channel":1,
         "lastUpdatedOn": 1501500000000
     }
 ]
