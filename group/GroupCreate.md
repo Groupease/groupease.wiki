@@ -34,7 +34,7 @@ Group 'id' MUST NOT be provided.
 {
     "name": "CS6675-Team1",
     "description": "Groupease"
-    "channel":1
+    "channel": 1
 }
 ```
 
@@ -51,7 +51,7 @@ Group 'id' MUST NOT be provided.
     "id": 2,
     "name": "CS6675-Team1",
     "description": "Groupease",
-    "channel":1,
+    "channel": 1,
     "lastUpdatedOn": 1519515667372
 }
 ```
