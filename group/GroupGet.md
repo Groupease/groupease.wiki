@@ -5,7 +5,7 @@ Return a details for a single Groupin the channel.
 
 **URL** : `/api/channel/:channelID/groups/:groupid`
 
-**URL Parameters** : `channelId=[long]` where `channelId` is the ID of the Channel on the server`
+**URL Parameters** : `channelId=[long]` where `channelId` is the ID of the Channel on the server
                        `groupId=[long]` where `groupId` is the ID of the Group on the server`.
 
 **Method** : `GET`
