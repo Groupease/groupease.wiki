@@ -15,7 +15,7 @@ Update an existing Group if and only if they are an Owner of the Group.
                            `User is a Group Owner`
 
 **Data constraints** :
-
+Channel 'id' MUST be provided.
 Group 'id' MUST be provided.
 Group 'name' MUST be provided, unique, and not empty.
 Group 'description' MAY be provided.
@@ -23,7 +23,8 @@ Group 'description' MAY be provided.
 ```json
 {
     "id": "[long]",
-    "name": "[unicode 1 char min]"
+    "name": "[unicode 1 char min]",
+    "channel":"[long]"
 }
 ```
 
@@ -33,6 +34,7 @@ Group 'description' MAY be provided.
 {
     "id": 2,
     "name": "CS6675-Team1",
+     "channel": 1,
     "description": "Groupease"
 }
 ```
