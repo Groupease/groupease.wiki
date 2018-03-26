@@ -1,12 +1,12 @@
 # Get a Single Group
 
 
-Return a details for a single Group.
+Return a details for a single Groupin the channel.
 
 **URL** : `/api/channel/:channelID/groups/:groupid`
 
-**URL Parameters** : `ChannelId=[long]` where `ChannelId` is the ID of the Channel on the server
-                       groupId=[long]` where `groupId` is the ID of the Group on the server`.
+**URL Parameters** : `channelId=[long]` where `channelId` is the ID of the Channel on the server`
+                       `groupId=[long]` where `groupId` is the ID of the Group on the server`.
 
 **Method** : `GET`
 
@@ -29,6 +29,7 @@ Return a details for a single Group.
     "id": 2,
     "name": "CS6675-Team1",
     "description": "Groupease",
+    "channel":1,
     "lastUpdatedOn": 1519515667372
 }
 ```
