@@ -2,15 +2,17 @@
 
 Update an existing Group if and only if they are an Owner of the Group.
 
-**URL** : `/api/groups/:id`
+**URL** : `/api/channel/:channelId/groups/:id`
 
-**URL Parameters** : `id=[long]` where `id` is the ID of the Group on the server.
+**URL Parameters** : `channelId=[long]` where `channelId` is the ID of the Channel on the server.
+                     `groupId=[long]` where `groupId` is the ID of the Group on the server.
 
 **Method** : `PUT`
 
 **Auth required** : YES
 
-**Permissions required** : User is a Group Owner
+**Permissions required** : `User is member of channel`
+                           `User is a Group Owner`
 
 **Data constraints** :
 
@@ -42,18 +44,45 @@ Group 'description' MAY be provided.
 **Code** : `200 OK`
 
 **Content example** : For the example above, when the 'name' and 'description' are updated and
-posted to `/api/groups/2`...
+posted to `/api/channels/1/groups/2`...
 
 ```json
 {
     "id": 2,
     "name": "CS6675-Team1",
     "description": "Groupease",
+    "channel":1,
     "lastUpdatedOn": 1519515667372
 }
 ```
 
 ## Error Response
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+**Condition** : The Channel ID is not valid.
+
+**Code** : `404 NOT FOUND`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.ChannelNotFoundException",
+    "message": "Channel {id} not found."
+}
+```
 
 **Condition** : User is not member of the channel.
 
@@ -174,6 +203,7 @@ E.g. if Group already exits:
     "id": 2,
     "name": "CS6675-Team1",
     "description": "Groupease",
+    "channel":1,
     "lastUpdatedOn": 100,
     "extraProperty": "This will be ignored and dropped."
 }
@@ -187,6 +217,7 @@ E.g. if Group already exits:
 {
     "id": 2,
     "name": "CS6675-Team1",
+    "channel":1,
     "description": "Groupease",
     "lastUpdatedOn": 1519515667372
 }
