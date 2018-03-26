@@ -5,6 +5,11 @@ not already exist.
 
 **URL** : `/api/channels/:channelID/groups/`
 
+**URL Parameters** :
+`channelId=[long]` where `channelId` is the ID of a Channel on the server.
+`groupId=[long]` where `groupId` is the ID of a Group on the server.
+
+
 **Method** : `POST`
 
 **Auth required** : YES
@@ -29,6 +34,7 @@ Group 'id' MUST NOT be provided.
 {
     "name": "CS6675-Team1",
     "description": "Groupease"
+    "channel":1
 }
 ```
 
@@ -45,6 +51,7 @@ Group 'id' MUST NOT be provided.
     "id": 2,
     "name": "CS6675-Team1",
     "description": "Groupease",
+    "channel":1,
     "lastUpdatedOn": 1519515667372
 }
 ```
