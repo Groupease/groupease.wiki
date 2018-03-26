@@ -2,7 +2,7 @@
 
 Update an existing Group if and only if they are an Owner of the Group.
 
-**URL** : `/api/channel/:channelId/groups/:id`
+**URL** : `/api/channel/:channelId/groups/:groupid`
 
 **URL Parameters** : `channelId=[long]` where `channelId` is the ID of the Channel on the server.
                      `groupId=[long]` where `groupId` is the ID of the Group on the server.
