@@ -5,7 +5,7 @@ Return all Groups in alphabetical order by name.
 **URL** : `/api/channels/:channelID/groups`
 
 **URL Parameters** : `channelId=[long]` where `channelId` is the ID of a Channel on the server.
-`groupId=[long]` where `groupId` is the ID of a Group on the server.
+
 
 **Method** : `GET`
 
