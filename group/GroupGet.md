@@ -3,15 +3,16 @@
 
 Return a details for a single Group.
 
-**URL** : `/api/groups/:id`
+**URL** : `/api/channel/:channelID/groups/:groupid`
 
-**URL Parameters** : `id=[long]` where `id` is the ID of the Group on the server.
+**URL Parameters** : `ChannelId=[long]` where `ChannelId` is the ID of the Channel on the server
+                       groupId=[long]` where `groupId` is the ID of the Group on the server`.
 
 **Method** : `GET`
 
 **Auth required** : YES
 
-**Permissions required** : None
+**Permissions required** : User need to be member of the channel.
 
 **Data constraints** : `{}`
 
@@ -47,7 +48,7 @@ Return a details for a single Group.
 }
 ```
 
-### Or
+
 
 **Condition** : If Group does not exist with the provided `id` parameter.
 
@@ -59,5 +60,34 @@ Return a details for a single Group.
 {
     "type": "io.github.groupease.exception.GroupNotFoundException",
     "message": "Channel {id} not found."
+}
+```
+
+### Or
+
+**Condition** : The Channel ID is not valid.
+
+**Code** : `404 NOT FOUND`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.ChannelNotFoundException",
+    "message": "Channel {id} not found."
+}
+```
+
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
 }
 ```
