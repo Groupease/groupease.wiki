@@ -3,7 +3,7 @@
 Create a new Group if a Group with the provided name does
 not already exist.
 
-**URL** : `/api/groups/`
+**URL** : `/api/channels/:channelID/groups/`
 
 **Method** : `POST`
 
