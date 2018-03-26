@@ -2,13 +2,16 @@
 
 Return all Groups in alphabetical order by name.
 
-**URL** : `/api/groups`
+**URL** : `/api/channels/:channelID/groups`
+
+**URL Parameters** :
+`channelId=[long]` where `channelId` is the ID of a Channel on the server.
 
 **Method** : `GET`
 
 **Auth required** : YES
 
-**Permissions required** : None
+**Permissions required** : User needs to be the member of the group.
 
 **Data constraints** : `{}`
 
@@ -60,3 +63,32 @@ Return all Groups in alphabetical order by name.
     "message": "User needs to be member of the channel."
 }
 ```
+
+**Condition** : User is not authenticated.
+
+**Code** : `401 Unauthorized`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.NotSignedInException",
+    "message": "Authentication is required."
+}
+```
+
+### Or
+
+**Condition** : The Channel ID is not valid.
+
+**Code** : `404 NOT FOUND`
+
+**Content** :
+
+```json
+{
+    "type": "io.github.groupease.exception.ChannelNotFoundException",
+    "message": "Channel {id} not found."
+}
+```
+
