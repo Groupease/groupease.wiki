@@ -1,15 +1,16 @@
 * [[Home|Home]]
 * [[Requirements|Requirements]]
-* UI SPECIFICATION
-    * [[Homepage | Homepage]]
-    * [[login| Login]]
-    * [[ User Profile | User Profile]]
-    * [[ Channel Profile | Channel Profile]]
-    * [[ Group Profile| Group Profile]]
-    * [[ Groups in a channel | Groups in a channel ]]
-    
-
-
+* UI Specification
+    * [[Home Page|HomePage]]
+    * [[Dashboard|Dashboard]]
+    * [[Channel Directory|ChannelDirectory]]
+    * [[Channel-specific Views|ChannelSpecific]]
+        * [[Channel Home|ChannelHome]]
+        * [[Channel Member Directory|ChannelMemberDirectory]]
+        * [[Channel Groups Directory|ChannelGroupsDirectory]]
+        * [[Channel Member Details|ChannelMemberDetails]]
+        * [[Channel Group Details|ChannelGroupDetails]]
+        * [[Channel Admin|ChannelAdmin]]
 * REST API
     * Channel
         * [[List|ChannelList]]
