@@ -1,5 +1,15 @@
 * [[Home|Home]]
 * [[Requirements|Requirements]]
+* UI SPECIFICATION
+    * [[Homepage | Homepage]]
+    * [[login| Login]]
+    * [[ User Profile | User Profile]]
+    * [[ Channel Profile | Channel Profile]]
+    * [[ Group Profile| Group Profile]]
+    * [[ Groups in a channel | Groups in a channel ]]
+    
+
+
 * REST API
     * Channel
         * [[List|ChannelList]]
