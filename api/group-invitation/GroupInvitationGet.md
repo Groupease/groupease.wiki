@@ -18,7 +18,7 @@ Return all Group Invitations by sent date in descending order.
 
 ## Success Responses
 
-**Condition** : The Channel with the provided ID exists.
+**Condition** : The Group Invitation with the provided ID exists.
 
 **Code** : `200 OK`
 
@@ -107,8 +107,8 @@ Return all Group Invitations by sent date in descending order.
 
 ```json
 {
-    "type": "io.github.groupease.exception.ChannelInvitationNotFoundException",
-    "message": "Channel Invitation {id} not found."
+    "type": "io.github.groupease.exception.GroupInvitationNotFoundException",
+    "message": "Group Invitation {id} not found."
 }
 ```
 
