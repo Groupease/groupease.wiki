@@ -2,7 +2,7 @@
 
 Return all Group Invitations by sent date in descending order.
 
-**URL** : `/api/users/:userId/channels/:channelID/group-invitations/`
+**URL** : `/api/users/:userId/channels/:channelId/group-invitations/`
 
 **URL Parameters** : `userId=[long]` where `userId` is the ID of a User on the server.
                      `channelId=[long]` where `channelId` is the ID of a channel on the server.
