@@ -6,7 +6,7 @@ Return details of single group invitation.
 
 **URL Parameters** : `userId=[long]` where `userId` is the ID of a User on the server.
                      `channelId=[long]` where `channelId` is the ID of a channel on the server.
-                     ``groupInvitationId=[long]` where `groupInvitationId` is the ID of group inviation on the server.`
+                     `groupInvitationId=[long]` where `groupInvitationId` is the ID of group inviation on the server.`
 
 **Method** : `GET`
 
