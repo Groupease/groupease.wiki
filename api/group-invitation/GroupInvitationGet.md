@@ -1,6 +1,6 @@
 # List All the Group Invitations for a User
 
-Return all Group Invitations by sent date in descending order.
+Return details of single group invitation.
 
 **URL** : `/api/users/:userId/channels/:channelID/group-invitations/:groupInvitationID`
 
