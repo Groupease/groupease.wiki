@@ -38,7 +38,6 @@
         * [[Get|ChannelMemberGet]]
         * [[Update|ChannelMemberUpdate]]
         * [[Delete|ChannelMemberDelete]]
-        * [[Toggle Owner|ChannelMemberToggleOwner]]
     * Group
         * [[List|GroupList]]
         * [[Get|GroupGet]]
