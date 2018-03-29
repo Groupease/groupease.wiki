@@ -18,6 +18,7 @@
         * [[Create|ChannelCreate]]
         * [[Update|ChannelUpdate]]
         * [[Delete|ChannelDelete]]
+        * [[Leave|ChannelLeave]]
     * Channel Invitation
         * [[List|ChannelInvitationList]]
         * [[Get|ChannelInvitationGet]]
