@@ -43,7 +43,6 @@
         * [[Get|GroupGet]]
         * [[Create|GroupCreate]]
         * [[Update|GroupUpdate]]
-        * [[Leave|GroupLeave]]
     * Group Invitation
         * [[List|GroupInvitationList]]
         * [[Get|GroupInvitationGet]]
