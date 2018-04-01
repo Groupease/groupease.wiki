@@ -11,7 +11,7 @@ Return all Groups in alphabetical order by name.
 
 **Auth required** : YES
 
-**Permissions required** : User needs to be the member of the group.
+**Permissions required** : User needs to be a member of the channel.
 
 **Data constraints** : `{}`
 
