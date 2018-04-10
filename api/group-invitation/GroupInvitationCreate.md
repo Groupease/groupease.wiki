@@ -1,6 +1,6 @@
 # Create Group Invitation
 
-Allows a Group Owner to create a new Group Invitation
+Allows a Group member to create a new Group Invitation
 so a User who is not a Group Member can join the Group.
 
 **URL** : `/api/users/:userId/channels/:channelID/group-invitations`
@@ -13,14 +13,14 @@ so a User who is not a Group Member can join the Group.
 
 **Auth required** : YES
 
-**Permissions required** : User is a Group Owner
+**Permissions required** : User is a Group member
                            
 
 **Data constraints**
 
 Group MUST be provided, and contain its 'id' field.
-recipient MUST be provided, and contain its 'id' field.
-channel id MUST be SENT. 
+recipient MAY be provided. If it is provided, it MUST contain its 'id' field and the id must match the userId URL parameter.
+ 
 
 ```json
 {
@@ -29,11 +29,7 @@ channel id MUST be SENT.
     },
     "recipient": {
         "id": "[long]"
-    },
-  channel:{
-     "id":"[long]"
-   }
-
+    }
 }
 ```
 
@@ -52,6 +48,7 @@ channel id MUST be SENT.
         "id": 12345,
         "group": {
             "id": 2,
+            "channel": 1,
             "name": "CS6675-Team1",
             "description": "Groupease",
             "lastUpdatedOn": 1519515667372
@@ -72,8 +69,7 @@ channel id MUST be SENT.
             "picture": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Wikipedia-iconsdaa.png",
             "nickname": "jdoe1",
             "lastUpdatedOn": 1502000000000
-        },
-       channel: 1
+        }
     }
 ]
 ```
@@ -154,7 +150,7 @@ channel id MUST be SENT.
 
 ### Or
 
-**Condition** : Authorized User is not Owner of Group at URL.
+**Condition** : Authorized User is not a member of Group at URL.
 
 **Code** : `403 FORBIDDEN`
 
@@ -162,8 +158,8 @@ channel id MUST be SENT.
 
 ```json
 {
-    "type": "io.github.groupease.exception.GroupEditByNonOwnerException",
-    "message": "Group {id} cannot be edited by a non-owner."
+    "type": "io.github.groupease.exception.NotGroupMemberException",
+    "message": "Cannot send an invitation for a Group you are not a member of"
 }
 ```
 
