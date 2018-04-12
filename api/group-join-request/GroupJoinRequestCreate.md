@@ -2,7 +2,7 @@
 
 Allows a User who is not a Group Member to send a Join Request to the Group Members(s).
 
-**URL** : `/api/channels/:channelId/groups/groupID/join-requests`
+**URL** : `/api/channels/:channelId/groups/groupID/groupjoin-requests`
 
 **URL Parameters** : `channelId=[long]` where `channelId` is the ID of a Channel on the server.
 `groupID=[long]` where `groupID` is the ID of the group.
