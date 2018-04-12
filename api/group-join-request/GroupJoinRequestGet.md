@@ -1,6 +1,6 @@
-# Get Single Channel Join Request
+# Get Single Group Join Request
 
-Returns the details for a single Channel Join Request.
+Returns the details for a single Group Join Request.
 
 **URL** : `/api/channels/:channelId/groups/groupID/Groupjoin-requests/:GroupjoinRequestId`
 
@@ -57,7 +57,7 @@ Returns the details for a single Channel Join Request.
 
 ### Or
 
-**Condition** : Authenticated User is not an Owner of the Channel.
+**Condition** : Authenticated User is not a member of the group.
 
 **Code** : `403 FORBIDDEN`
 
@@ -65,8 +65,8 @@ Returns the details for a single Channel Join Request.
 
 ```json
 {
-    "type": "io.github.groupease.exception.ChannelJoinRequestViewByNonOwnerException",
-    "message": "Channel join requests can only be viewed by an owner of the channel."
+    "type": "io.github.groupease.exception.GroupJoinRequestViewByNonMemberException",
+    "message": "Group join requests can only be viewed by an member of the group."
 }
 ```
 
