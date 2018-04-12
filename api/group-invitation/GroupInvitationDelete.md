@@ -1,6 +1,6 @@
 # Delete an Existing Group Invitation
 
-Allows a Group Owner to delete (i.e. withdraw) an existing Group Invitation.
+Allows a Group member to delete (i.e. withdraw) an existing Group Invitation.
 
 **URL** : `/api/users/:userId/channels/:channelID/group-invitations/:groupInvitationID`
 
@@ -12,13 +12,13 @@ Allows a Group Owner to delete (i.e. withdraw) an existing Group Invitation.
 
 **Auth required** : YES
 
-**Permissions required** : User is a Group Owner
+**Permissions required** : User is a Group member
 
 **Data** : `{}`
 
 ## Success Responses
 
-**Condition** : If the Group Invitation exists and Authenticated User is a Group Owner.
+**Condition** : If the Group Invitation exists and Authenticated User is a Group member.
 
 **Code** : `204 NO CONTENT`
 
@@ -56,7 +56,7 @@ Allows a Group Owner to delete (i.e. withdraw) an existing Group Invitation.
 
 ### Or
 
-**Condition** : Authorized User is not an Owner of Group in Invitation.
+**Condition** : Authorized User is not an member of Group in Invitation.
 
 **Code** : `403 FORBIDDEN`
 
@@ -64,7 +64,7 @@ Allows a Group Owner to delete (i.e. withdraw) an existing Group Invitation.
 
 ```json
 {
-    "type": "io.github.groupease.exception.GroupInvitationDeleteByNonOwnerException",
-    "message": "Channel Invitation {id} can only be deleted by a channel owner."
+    "type": "io.github.groupease.exception.GroupInvitationDeleteByNonmemberException",
+    "message": "Channel Invitation {id} can only be deleted by a channel member."
 }
 ```
