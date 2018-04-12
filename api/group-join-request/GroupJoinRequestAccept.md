@@ -7,7 +7,7 @@ Allows an Group Member  to accept a Group Join Request, immediately adding the r
 **URL Parameters** :
 `channelId=[long]` where `channelId` is the ID of a Channel on the server.
 `groupID=[long]` where `groupId` is the ID of the group on the server.
-`joinRequestId=[long]` where `joinRequestId` is the ID of a Join Request for the specified Channel on the server.
+`joinRequestId=[long]` where `joinRequestId` is the ID of a Join Request for the specified group on the server.
 
 **Method** : `POST`
 
@@ -59,7 +59,7 @@ Allows an Group Member  to accept a Group Join Request, immediately adding the r
 
 ### Or
 
-**Condition** : Authenticated User is not a member of the Channel.
+**Condition** : Authenticated User is not a member of the group.
 
 **Code** : `403 FORBIDDEN`
 
@@ -67,7 +67,7 @@ Allows an Group Member  to accept a Group Join Request, immediately adding the r
 
 ```json
 {
-    "type": "io.github.groupease.exception.GroupJoinRequestViewByNonOwnerException",
-    "message": "Group join requests can only be accepted by a member of the channel."
+    "type": "io.github.groupease.exception.GroupJoinRequestViewByNonMemberException",
+    "message": "Group join requests can only be accepted by a member of the group."
 }
 ```
