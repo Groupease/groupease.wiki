@@ -4,12 +4,12 @@
 
 Allows a member  to reject a group Join Request. The requestor will not become a group Member.
 
-**URL** : `/api/channels/:channelId/groups/groupID/join-requests/:joinRequestId/rejection`
+**URL** : `/api/channels/:channelId/groups/groupID/groupjoin-requests/:groupjoinRequestId/rejection`
 
 **URL Parameters** :
 `channelId=[long]` where `channelId` is the ID of a Channel on the server.
 `groupID`=[long] where `groupID` is the ID of the group on the the channel. 
-`joinRequestId=[long]` where `joinRequestId` is the ID of a Join Request for the specified group on the server.
+`groupjoinRequestId=[long]` where `groupjoinRequestId` is the ID of a Join Request for the specified group on the server.
 
 **Method** : `POST`
 
