@@ -2,12 +2,12 @@
 
 Allows an Group Member  to accept a Group Join Request, immediately adding the requestor as a Group Member.
 
-**URL** : `/api/channels/:channelId/groups/groupID/join-requests/:joinRequestId/acceptance`
+**URL** : `/api/channels/:channelId/groups/groupID/groupjoin-requests/:groupjoinRequestId/acceptance`
 
 **URL Parameters** :
 `channelId=[long]` where `channelId` is the ID of a Channel on the server.
 `groupID=[long]` where `groupId` is the ID of the group on the server.
-`joinRequestId=[long]` where `joinRequestId` is the ID of a Join Request for the specified group on the server.
+`groupjoinRequestId=[long]` where `groupjoinRequestId` is the ID of a Join Request for the specified group on the server.
 
 **Method** : `POST`
 
