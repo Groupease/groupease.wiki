@@ -18,7 +18,7 @@ Returns details for all outstanding Group Join Requests for a group.
 
 ## Success Responses
 
-**Condition** : The Channel with the provided ID exists.
+**Condition** : The Group with the provided ID exists.
 
 **Code** : `200 OK`
 
