@@ -2,7 +2,7 @@
 
 Update an existing Channel Member profile if and only if they are the Channel Member.
 
-**URL** : `/api/channels/:cid/member/:mid`
+**URL** : `/api/channels/:channelId/members/:memberId`
 
 **URL Parameters** : `cid=[long]` where `cid` is the ID of the Channel on the server and `mid=[long]` where `mid` is the ID of the member in the channel.
 
