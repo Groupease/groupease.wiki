@@ -2,7 +2,7 @@
 
 Returns the details for a single Member in a Channel.
 
-**URL** : `/api/channels/:channelId/member/:memberId`
+**URL** : `/api/channels/:channelId/members/:memberId`
 
 **URL Parameters** :
 `channelId=[long]` where `channelId` is the ID of a Channel on the server.
