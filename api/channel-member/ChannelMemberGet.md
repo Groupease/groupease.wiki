@@ -5,8 +5,18 @@ Returns the details for a single Member in a Channel.
 **URL** : `/api/channels/:channelId/members/:memberId`
 
 **URL Parameters** :
-`channelId=[long]` where `channelId` is the ID of a Channel on the server.
-`memberId=[long]` where `memberId` is the ID of a Member in a Channel on the server.
+* `channelId=[long]` where `channelId` is the ID of a Channel on the server.
+* `memberId=[long]` where `memberId` is the ID of a Member in a Channel on the server.
+
+**Method** : `GET`
+
+### OR
+
+**URL** : `/api/channels/:channelId/members?:userId`
+
+**URL Parameters** :
+* `channelId=[long]` where `channelId` is the ID of a Channel on the server.
+* `userId=[long]` where `userId` is the ID of a User that is a member in a Channel on the server.
 
 **Method** : `GET`
 
