@@ -12,11 +12,11 @@ Returns the details for a single Member in a Channel.
 
 ### OR
 
-**URL** : `/api/channels/:channelId/members?userId=:userId`
+**URL** : `/api/channels/:channelId/members/current`
 
 **URL Parameters** :
 * `channelId=[long]` where `channelId` is the ID of a Channel on the server.
-* `userId=[long]` where `userId` is the ID of a User that is a member in a Channel on the server.
+* `current` reflects that the current user's member record should be returned.
 
 **Method** : `GET`
 
